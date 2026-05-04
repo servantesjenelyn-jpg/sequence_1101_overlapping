@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping
+vclk_div
+!s110 1777342086
+!i10b 1
+!s100 9YLMLC<LKLLmWElGB2H@81
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I`zaoR6RT[K6dk<_TI]h9O0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1777339595
+8C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/clk_div.v
+FC:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/clk_div.v
+!i122 19
+L0 14 21
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1777342086.000000
+!s107 C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/clk_div.v|
+!i113 1
+Z4 o-work work
+Z5 tCvgOpt 0
+vsequence_101
+!s110 1777342589
+!i10b 1
+!s100 5KZblV810jhF9alnGhTa^3
+R1
+IcN@zIe:>6WE3A3e8KP0Mo1
+R2
+R0
+w1777342587
+Z6 8C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v
+Z7 FC:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v
+!i122 21
+L0 15 63
+R3
+r1
+!s85 0
+31
+!s108 1777342589.000000
+Z8 !s107 C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v|
+!i113 1
+R4
+R5
+vsequence_110
+!s110 1777340626
+!i10b 1
+!s100 DOjz[UUWiPCG70?[fXWK;1
+R1
+IoWP`L3V9EnJDC1a[=R`eR3
+R2
+R0
+w1777338791
+R6
+R7
+!i122 18
+L0 15 58
+R3
+r1
+!s85 0
+31
+!s108 1777340626.000000
+R8
+!s90 -reportprogress|300|-work|work|C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v|
+!i113 1
+R4
+R5
+vtestbench
+!s110 1777342089
+!i10b 1
+!s100 ai1mV7oD^h5LTeVP3Y>362
+R1
+IDEbn09Bm9OoR8^0SDGZ<T3
+R2
+R0
+w1776135842
+8C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/testbench.v
+FC:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/testbench.v
+!i122 20
+L0 2 36
+R3
+r1
+!s85 0
+31
+!s108 1777342089.000000
+!s107 C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/testbench.v|
+!i113 1
+R4
+R5

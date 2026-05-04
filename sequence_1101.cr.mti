@@ -1,0 +1,15 @@
+C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/clk_div.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/clk_div.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module clk_div
+
+Top level modules:
+	clk_div
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/School/Servantes/sequence_1101_overlapping/sequence_110.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module sequence_101
+
+Top level modules:
+	sequence_101
+
+} {} {}}
